@@ -59,8 +59,8 @@ def _get_fernet():
 # when that region is selected (see scrub()'s `regions` argument).
 PATTERNS = [
     ("EMAIL", r"[\w.+-]+@[\w-]+\.[\w.-]+", "ANY"),
-    ("NI_NUMBER", r"\b[A-CEGHJ-PR-TW-Z]{2}\s?\d{2}\s?\d{2}\s?\d{2}\s?[A-D]\b", "UK"),
-    ("UK_POSTCODE", r"\b[A-Z]{1,2}\d[A-Z\d]?\s?\d[A-Z]{2}\b", "UK"),
+    ("NI_NUMBER", r"\b(?i:[A-CEGHJ-PR-TW-Z]{2}\s?\d{2}\s?\d{2}\s?\d{2}\s?[A-D])\b", "UK"),
+    ("UK_POSTCODE", r"\b(?i:[A-Z]{1,2}\d[A-Z\d]?\s?\d[A-Z]{2})\b", "UK"),
     ("UK_MOBILE", r"\b07\d{3}\s?\d{6}\b", "UK"),
     ("UK_PHONE", r"\b0\d{2,4}\s?\d{3,4}\s?\d{3,4}\b", "UK"),
     ("PHONE", r"\b(?:\+?1[-.\s]?)?\(?\d{3}\)?[-.\s]?\d{3}[-.\s]?\d{4}\b", "US"),
